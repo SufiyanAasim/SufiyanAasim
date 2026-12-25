@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/ieee-dark.svg"><img src="assets/logos/ieee-light.svg" height="18" align="absmiddle" alt="IEEE"></picture>&nbsp; Member Number 103096561
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/ieee-dark.svg"><img src="assets/logos/ieee-light.svg" height="24" alt="IEEE Member Number 103096561"></picture>
 </p>
 
 ## Experience
@@ -67,11 +67,12 @@
 ## Research paper
 
 **Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics**<br>
-<sub>M. A. Akram and M. S. Aasim · Zenodo preprint · December 2026</sub>
+<sub>M. A. Akram and M. S. Aasim · Preprint, arXiv:2612.40700 (cs.LG) · December 2026</sub>
 
 We tested which alert-filtering rules actually help anomaly detection on 250 daily sales series. Only the cooldown rule raised recall meaningfully, by up to 9.6 percentage points on high-volume series.
 
-<a href="https://doi.org/10.5281/zenodo.24883780"><img src="assets/buttons/preprint.svg" height="36" alt="Read the preprint on Zenodo"></a>
+<a href="https://arxiv.org/abs/2612.40700"><img src="assets/buttons/arxiv.svg" height="36" alt="Read the paper on arXiv"></a>
+<a href="https://doi.org/10.5281/zenodo.24883780"><img src="assets/buttons/zenodo.svg" height="36" alt="View the paper on Zenodo"></a>
 
 ## Skills
 
@@ -147,4 +148,4 @@ Full-Stack Web Development · Digital Marketing &amp; SEO
 **Bachelor of Software Engineering** · Bahria University Karachi Campus · Expected 2027<br>
 Final-year project: SolarVision AR, a phone-based app for surveying flat roofs for solar panels.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let's talk tech"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let's build something that holds up."></picture>
