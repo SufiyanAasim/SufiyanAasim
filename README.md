@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Software Engineering undergraduate working in MLOps and deployment</b><br>
+  <b>Software Engineering undergraduate working in MLOps</b><br>
   Quality assurance background since 2023
 </p>
 
@@ -146,6 +146,7 @@ Full-Stack Web Development · Digital Marketing &amp; SEO
 ## Education
 
 **Bachelor of Software Engineering** · Bahria University Karachi Campus · Expected 2027<br>
-Final-year project: SolarVision AR, a phone-based app for surveying flat roofs for solar panels.
+**Final-year project: SolarVision AR, a phone-based app for surveying flat roofs for solar panels.**<br>
+In progress: on-device measurement with ARCore, targeting 5–10 cm accuracy in under 20 minutes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-footer-dark.svg"><img src="assets/wave-footer-light.svg" width="100%" alt="Let's build something that holds up."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-wave-dark.svg"><img src="assets/footer-wave-light.svg" width="100%" alt="Let's build something that holds up!"></picture>
