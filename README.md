@@ -1,160 +1,219 @@
-<img src="https://capsule-render.vercel.app/api?type=blur&height=250&color=0:0891b2,50:7c3aed,100:db2777&text=Mohammad%20Sufiyan%20Aasim&fontSize=46&fontAlign=50&fontAlignY=47&animation=twinkling&desc=build.%20test.%20ride.%20ship.&descSize=18&descAlignY=60&section=footer" width="100%" alt="Mohammad Sufiyan Aasim - build, test, ride, ship" />
-
 <p align="center">
-  <b>Software Engineering Undergraduate · Bahria University Karachi Campus</b><br/>
-  SQE Executive · Former Chief Quality Officer (QA Lead) · SDET · Data Sciences · AI/ML Engineering &nbsp;|&nbsp; Open to Affiliation Work
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="M Sufiyan Aasim">
+  </picture>
 </p>
 
 <p align="center">
-  <i>I build tested, documented, real-world software. Off the keyboard, I recharge on two wheels.<br/>Always up for connecting with people shipping useful things.</i>
+  <b>Software Engineering undergraduate working in MLOps and deployment</b><br>
+  Quality assurance background since 2023, from SQA intern to Chief Quality Officer<br>
+  Karachi, Pakistan
 </p>
-
----
-
-# 👨‍💻 About Me
 
 <p align="center">
-  <img src="assets/terminal-card.svg" width="640" alt="Mohammad Sufiyan Aasim — Terminal Profile" />
+  <a href="https://www.linkedin.com/in/sufiyanaasim"><img src="assets/buttons/linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="mailto:sufiyanaasim@outlook.com"><img src="assets/buttons/email.svg" height="36" alt="Email sufiyanaasim@outlook.com"></a>
+  <a href="https://orcid.org/0009-0003-3279-6453"><img src="assets/buttons/orcid.svg" height="36" alt="ORCID"></a>
 </p>
 
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#research">Research</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#education">Education</a> &nbsp;·&nbsp;
+  <a href="#certifications">Certifications</a>
+</p>
+
+## Projects
+
+Select a project to expand it.
+
+<details open>
+<summary><b>QueueLess</b> · Queue management that serves and retrains its own models</summary>
+<br>
+
+Solo project, May to July 2026. Customers take a digital token, follow their position live and get notified when they are called.
+
+- React, Express, Firebase and MongoDB, deployed on Vercel and Render, with four-level access control, an audit log and a RAG assistant over backend data.
+- A gradient-boosting service-time model and Isolation Forest anomaly bounds, trained on simulated queue events. The API reloads new models without a restart and has a rule-based fallback.
+- GitHub Actions retrains the models when the analytics code changes, runs 48 backend tests before each Render deploy, and builds the GHCR image with SBOM and provenance.
+
+<a href="https://queueless-beta.vercel.app"><img src="assets/buttons/live.svg" height="36" alt="Open the QueueLess live app"></a>
+<a href="https://github.com/SufiyanAasim/queueless"><img src="assets/buttons/source.svg" height="36" alt="QueueLess source code"></a>
+
+</details>
+
+<details>
+<summary><b>SolarVision AR</b> · Flat-roof solar site assessment (final-year project, ongoing)</summary>
+<br>
+
+Team leader and product owner of a 3-person team. A phone-based AR app for surveying flat RCC roofs.
+
+- The target is 5–10 cm accuracy in under 20 minutes per survey.
+- Designing an on-device measurement core with ARCore that gives panel-fit, height-cap and winter-shade verdicts with U95 uncertainty.
+- Each learned stage of the ML pipeline ships only after passing an accuracy gate declared in advance.
+- A companion web portal for the installer company is in requirements gathering.
+
+</details>
+
+<details>
+<summary><b>IGNIS</b> · Spaceflight fire-safety research console (NASA Space Apps 2026)</summary>
+<br>
+
+Built by a 3-person team over 24 NASA combustion research profiles.
+
+- Compares seven Saffire burn cases with Moon Base atmosphere targets, and covers 154 smoke-detector rows with missing-data controls.
+- Includes a claim checker that tests requested claims against 10 reviewed applicability rules.
+- I deployed the web service on Render and connected its custom domain.
+
+<a href="https://ignisatlis.earth"><img src="assets/buttons/live.svg" height="36" alt="Open the IGNIS live app"></a>
+
+</details>
+
+<details>
+<summary><b>S-NIDS</b> · Network intrusion detection with three models side by side</summary>
+<br>
+
+Built with [Muhammad Taha Siddiqui](https://github.com/13eeCoder). A Python and Streamlit research project based on the NSL-KDD benchmark, not a production IDS.
+
+- Runs Random Forest, Decision Tree and Isolation Forest on the same packets and turns their disagreements into a triage queue.
+- Accepts live capture or a Wireshark file, with alerting, evidence exports and a read-only REST API.
+
+<a href="https://s-nids-dashboard.onrender.com"><img src="assets/buttons/live.svg" height="36" alt="Open the S-NIDS live app"></a>
+<a href="https://github.com/SufiyanAasim/smart-network-intrusion-detection-system"><img src="assets/buttons/source.svg" height="36" alt="S-NIDS source code"></a>
+
+</details>
+
+<details>
+<summary><b>DigiWallSys</b> · Digital wallet on a double-entry ledger</summary>
+<br>
+
+A full-stack wallet with a Node.js and PostgreSQL backend and an Expo app for Android, iOS and web.
+
+- Every transfer posts a balanced debit and credit, and ledger entries cannot be changed after insertion.
+- QR payments, scheduled transfers, fraud limits, spending alerts and audited admin operations.
+
+<a href="https://digiwallsys.vercel.app"><img src="assets/buttons/live.svg" height="36" alt="Open the DigiWallSys live app"></a>
+<a href="https://github.com/SufiyanAasim/digiwallsys"><img src="assets/buttons/source.svg" height="36" alt="DigiWallSys source code"></a>
+
+</details>
+
+<details>
+<summary><b>Process Monitor &amp; Manager</b> · Linux process control from the terminal</summary>
+<br>
+
+A menu-driven Bash CLI, a Zenity GUI and a live <code>curses</code> dashboard for Ubuntu and other Linux systems.
+
+- Search, sort, suspend, resume and end processes, with load alerts and CSV export.
+- Uses standard Linux tooling, with no third-party packages.
+
+<a href="https://github.com/SufiyanAasim/process-monitor-manager"><img src="assets/buttons/source.svg" height="36" alt="Process Monitor and Manager source code"></a>
+
+</details>
+
+<br>
+
+<a href="https://github.com/SufiyanAasim?tab=repositories"><img src="assets/buttons/repositories.svg" height="36" alt="All repositories"></a>
+
+## Research
+
+**Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics**<br>
+M. A. Akram (Project Leader) and M. S. Aasim (Researcher). Zenodo preprint, December 2026.
+
+A pre-registered study of 4 alert gates in 12 configurations, with 6 anomaly detectors on 250 daily sales series from the M5 dataset. Every setup had the same false-alert budget.
+
+| Finding | Result |
+|:--|:--|
+| Cooldown was the only gate that raised recall meaningfully | up to +9.6 pp on high-volume series |
+| A drop-only gate reduced recall | 25.5 to 28.3 pp lower on low-count series |
+| Poisson CUSUM caught more downward faults on low-count series | 42.7%, against at most 4.6% for symmetric single-day detectors |
+
+<a href="https://doi.org/10.5281/zenodo.24883780"><img src="assets/buttons/preprint.svg" height="36" alt="Read the preprint on Zenodo"></a>
+
+## Experience
+
+<details open>
+<summary><b>Instant Solutions Lab (ISL)</b> · SQE Executive · Apr 2026 – Jun 2026</summary>
+
+- Ran API, UI/UX and functional testing across 7+ mobile and web products, using Android Studio and TestFlight.
+- Triaged Android and iOS crash reports in Firebase Crashlytics and logged the reproducible ones with detailed steps.
+- Wrote the documentation suite for CancunAI (SRS, FRS, Definition of Done, business logic, QA walkthroughs) and designed user flows for a Hospital Management System.
+
+</details>
+
+<details>
+<summary><b>codiosync</b> · SQA Executive &amp; Founding Member · Sep 2025 – Dec 2025</summary>
+
+- Ran manual and API regression cycles across 7 modules of themetalytics, a SaaS institute management system.
+- Maintained QA documentation and coordinated defect tracking with sprint cycles.
+- Handled sales and marketing for the product, including Meta Ads.
+
+</details>
+
+<details>
+<summary><b>Quantaflix</b> · QA Engineer, then Chief Quality Officer · Apr 2025 – Oct 2025</summary>
+
+- Promoted in June 2025 to lead a 3-person QA team, owning test planning, acceptance criteria and release readiness.
+- Led QA for T.R.A.V.E.L, a SaaS B2C ERP, across booking, vendor-management and customer workflows.
+- Standardized defect tracking in Jira and set up recurring quality reporting.
+- As QA Engineer, logged 50+ UI and usability defects, 27 of them in the first run.
+
+</details>
+
+<details>
+<summary><b>Clinet</b> · Co-Founder &amp; Business Administrator · Sep 2024 – Jan 2026</summary>
+
+- Worked directly with SaaS clients and turned their pain points into product requirements.
+- Delivered white-labeled standalone deployments for clients needing dedicated software.
+- Validated role-based workflows on Travenet, the venture's CRM and ERP platform, and ran its sales and marketing.
+
+</details>
+
+<details>
+<summary><b>YCSOL</b> · SQA Intern, then SQA Analyst · Aug 2023 – Aug 2024</summary>
+
+- Promoted from intern to analyst in September 2023.
+- Validated role-based access across admin, developer and financial roles on internal CRM/ERP platforms.
+- Ran regression and sanity cycles on YourCloudCampus, a cloud campus management system.
+- Wrote technical documentation and user manuals.
+
+</details>
+
+## Skills
+
+| Area | Tools and methods |
+|:--|:--|
+| **MLOps and deployment** | `GitHub Actions` `Docker` `GHCR` `Render` `Vercel` `Continuous Training` `Model Serving` |
+| **Machine learning** | `scikit-learn` `pandas` `NumPy` `Gradient Boosting` `Random Forest` `Isolation Forest` `Anomaly Detection` `RAG` |
+| **Testing** | `Manual` `API` `Functional` `UI` `Regression` `Sanity` `Exploratory` `Access Control` `Defect Triage` |
+| **QA documentation** | `Test Plans` `Test Cases` `Acceptance Criteria` `Defect Reports` `SRS/FRS` `User Manuals` |
+| **Languages** | `Python` `JavaScript` `C#` `SQL` `Bash` |
+| **Web and backend** | `React` `React Native` `Node.js` `Express.js` `ASP.NET Core MVC` `EF Core` `Firebase` `Supabase` |
+| **Databases** | `PostgreSQL` `MySQL` `MongoDB` `SQLite` |
+| **Tools** | `Jira` `Postman` `Firebase Crashlytics` `Android Studio` `TestFlight` `Git` |
+
+**Exposure:** Apache Flink, Airflow, MLflow, Next.js, Nest.js, Angular, Laravel, PHP, Java, Selenium, JMeter
+
+## Education
+
+**Bachelor of Software Engineering**, Bahria University Karachi Campus. Expected 2027.<br>
+PEC accredited, with a focus on AI/ML Engineering.
+
+## Certifications
+
+| Issuer | Certification | Year |
+|:--|:--|:--|
+| **SAP** | SAP Certified – Joule Studio Developer | 2026 |
+| **Confluent** | Data Streaming Engineer – Architect<br>Data Streaming Engineer – Apache Flink<br>Data Streaming Engineer Foundations | 2026 |
+| **Anthropic** | Claude with Amazon Bedrock<br>Claude on Google Cloud<br>Deploying Claude Enterprise with Confidence<br>AI Capabilities and Limitations | 2026 |
+| **OpenAI** | Agents and Workflows<br>Build with Retrieval-Augmented Generation<br>Optimize AI Application Performance | 2026 |
+| **NASA** | Space Apps Challenge – Galactic Problem Solver | 2026 |
+| **Aptech** | Full-Stack Web Development<br>Digital Marketing &amp; SEO | 2024 |
+
 ---
 
-# 🏢 Industry & Product Experience
-
-### 🔬 **Instant Solutions Lab (ISL)** — *SQE Executive*
-- Executed API, UI/UX, and functional QA across **7+ mobile & web products** (Fanatech, BandBox, Hometown, Ticketdrop, Rent-Pay Return) and authored technical SRS/FRS specifications for **CancunAI** HMS.
-
-### 🎯 **Quantaflix** — *Chief Quality Officer (QA Lead)*
-- Led a **3-person QA team**, establishing release criteria, standardized workflows, and end-to-end quality assurance for **T.R.A.V.E.L** (SaaS B2C ERP).
-
-### 🌐 **codiosync** — *SQA Executive & Founding Member*
-- Executed recurring manual and API regression testing cycles across 7 core modules on **themetalytics** (SaaS Institute Management System).
-
-### 💼 **Clinet** — *Co-Founder & Business Administrator*
-- Delivered white-labeled SaaS platform deployments and conducted exploratory product and RBAC validation on **Travenet** (Travel CRM & ERP).
-
-### 🛡️ **YCSOL** — *Software Quality Assurance Analyst (SQAA)*
-- Executed regression, sanity, and RBAC validation workflows on internal CRM/ERP platforms and **YourCloudCampus** (CCMS).
-
----
-
-# 🚀 Tech Stack & Skills
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧪 Testing &amp; Quality Engineering</h4>
-      <img src="https://img.shields.io/badge/Manual_Testing-0284C7?style=for-the-badge" alt="Manual Testing" />
-      <img src="https://img.shields.io/badge/API_Testing-2563EB?style=for-the-badge" alt="API Testing" />
-      <img src="https://img.shields.io/badge/Functional_Testing-0D9488?style=for-the-badge" alt="Functional Testing" />
-      <img src="https://img.shields.io/badge/UI%2FUX_Testing-0891B2?style=for-the-badge" alt="UI/UX Testing" />
-      <img src="https://img.shields.io/badge/Regression_Testing-16A34A?style=for-the-badge" alt="Regression Testing" />
-      <img src="https://img.shields.io/badge/Exploratory_Testing-7C3AED?style=for-the-badge" alt="Exploratory Testing" />
-      <img src="https://img.shields.io/badge/RBAC_Validation-DC2626?style=for-the-badge" alt="RBAC Validation" />
-      <img src="https://img.shields.io/badge/Defect_Lifecycle-EA580C?style=for-the-badge" alt="Defect Lifecycle" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛠️ QA Tools &amp; Documentation</h4>
-      <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/Crashlytics-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Crashlytics" />
-      <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
-      <img src="https://img.shields.io/badge/TestFlight-007AFF?style=for-the-badge&logo=apple&logoColor=white" alt="TestFlight" />
-      <img src="https://img.shields.io/badge/SRS%2FFRS_Specs-4F46E5?style=for-the-badge" alt="SRS/FRS Specs" />
-      <img src="https://img.shields.io/badge/Test_Plans_%26_DoD-059669?style=for-the-badge" alt="Test Plans &amp; DoD" />
-      <img src="https://img.shields.io/badge/Agile_%2F_Scrum-334155?style=for-the-badge" alt="Agile / Scrum" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💻 Programming Languages</h4>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 Web &amp; Backend Engineering</h4>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🗄️ Databases</h4>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚙️ Platforms &amp; DevOps</h4>
-      <img src="https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Linux Ubuntu" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-      <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    </td>
-  </tr>
-</table>
-
----
-
-# 🌟 Featured Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/SufiyanAasim/smart-network-intrusion-detection-system">Smart Network Intrusion Detection (S-NIDS)</a></h3>
-      <p>Multi-model network intrusion detection, consensus triage, and policy-governed autonomous defense workspace. Analyzes streaming network packets and orchestrates automated defensive responses against anomalies.</p>
-      <p><b>Tech:</b> <code>Python</code> • <code>Machine Learning</code> • <code>Network Security</code> • <code>Telemetry Streaming</code> • <code>Policy Automation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💳 <a href="https://github.com/SufiyanAasim/digiwallsys">DigiWallSys — Digital Wallet &amp; Ledger</a></h3>
-      <p>Full-stack digital wallet platform featuring verified funding, immutable double-entry ledger accounting, dynamic QR payments, transfer automation, fraud risk controls, spending alerts, and audited admin operations.</p>
-      <p><b>Tech:</b> <code>JavaScript</code> • <code>Node.js</code> • <code>Express</code> • <code>PostgreSQL</code> • <code>Double-Entry Accounting</code> • <code>REST API</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/SufiyanAasim/queueless">Queueless — Smart Queue System</a></h3>
-      <p>Cloud-native smart token &amp; queue management system featuring real-time queues, an integrated AI assistant, internal team messaging, and ML-powered wait-time predictions.</p>
-      <p><b>Tech:</b> <code>React</code> • <code>Node.js</code> • <code>Express</code> • <code>Firebase Firestore</code> • <code>Cloud Functions</code> • <code>Machine Learning</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/SufiyanAasim/process-monitor-manager">Process Monitor Manager</a></h3>
-      <p>Lightweight, menu-driven terminal CLI, Zenity GUI, and live auto-refreshing TUI dashboard for monitoring and managing Ubuntu/Linux system processes using native POSIX tooling (<code>procps</code>, <code>psmisc</code>, <code>curses</code>).</p>
-      <p><b>Tech:</b> <code>Bash / Shell</code> • <code>Linux (procps, curses)</code> • <code>Zenity GUI</code> • <code>POSIX Utilities</code> • <code>System Monitoring</code></p>
-    </td>
-  </tr>
-</table>
-
----
-
-# 📜 Education & Certifications
-
-### 🎓 Education
-* **Bachelors in Software Engineering (BSE)** — *Bahria University Karachi Campus* `Expected 2027`
-  * Focus: AI/ML Engineering
-  * Coursework: Software Quality Engineering, Data Sciences, Data Mining, Data Structures & Algorithms, OOP
-
-### 🏅 Certifications
-* **Claude Academy: AI Capabilities and Limitations** — *Anthropic* `2026`
-* **Claude with Google Cloud's Vertex AI** — *Anthropic* `2026`
-* **Full-Stack Web Development** — *Aptech* `2024`
-* **Digital Marketing & SEO** — *Aptech* `2024`
-
-<img src="assets/footer.svg" width="100%" alt="Let's talk tech — Connect on LinkedIn or Email via Outlook" />
-
-
+<p align="center">
+  Open to affiliation work and remote roles: <a href="mailto:sufiyanaasim@outlook.com">sufiyanaasim@outlook.com</a>
+</p>

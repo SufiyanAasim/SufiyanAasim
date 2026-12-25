@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" role="img" aria-labelledby="t">
+  <title id="t">M Sufiyan Aasim</title>
+  <style>
+    .trace { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2.6s cubic-bezier(.4,0,.2,1) both; }
+    .flag { animation: show .5s ease-out 2.2s both; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .trace, .flag { animation: none; } }
+  </style>
+  <text x="420" y="72" text-anchor="middle" fill="#f0f6fc" font-family="Georgia, 'Times New Roman', serif" font-size="58">M Sufiyan Aasim</text>
+  <path class="trace" pathLength="1" d="M4 132.8 L12 136.9 L20 133.9 L28 132.3 L36 133.7 L44 131.8 L52 127.6 L60 129.0 L68 134.3 L76 133.1 L84 125.2 L92 120.3 L100 120.9 L108 120.5 L116 118.9 L124 123.0 L132 130.8 L140 132.3 L148 127.4 L156 126.0 L164 130.5 L172 133.1 L180 132.4 L188 134.7 L196 138.6 L204 135.4 L212 126.0 L220 121.2 L228 123.5 L236 124.7 L244 122.6 L252 123.7 L260 127.4 L268 125.8 L276 120.0 L284 120.4 L292 128.2 L300 133.7 L308 133.8 L316 135.1 L324 137.7 L332 134.5 L340 127.1 L348 125.5 L356 130.4 L364 131.9 L372 127.4 L380 124.3 L388 124.4 L396 121.4 L404 116.4 L412 118.5 L420 127.4 L428 132.4 L436 130.6 L444 129.8 L452 132.4 L460 132.0 L468 128.8 L476 130.8 L484 137.2 L492 137.8 L500 130.5 L508 124.8 L516 124.1 L524 122.2 L532 118.7 L540 120.8 L548 127.6 L556 129.2 L564 124.0 L572 122.0 L580 126.4 L588 129.7 L596 130.1 L604 154.9 L612 169.7 L620 160.1 L628 130.7 L636 125.7 L644 127.5 L652 128.2 L660 125.2 L668 125.1 L676 127.9 L684 125.5 L692 118.3 L700 116.6 L708 123.1 L716 128.7 L724 129.6 L732 131.9 L740 136.2 L748 135.1 L756 128.9 L764 127.5 L772 133.0 L780 135.8 L788 131.9 L796 128.6 L804 128.0 L812 124.0 L820 117.1 L828 116.6 L836 123.9" fill="none" stroke="#2dd4bf" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="flag" cx="612" cy="169.7" r="9" fill="none" stroke="#fb923c" stroke-width="2.5"/>
+</svg>
