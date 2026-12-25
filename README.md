@@ -147,4 +147,4 @@ Full-Stack Web Development · Digital Marketing &amp; SEO
 **Bachelor of Software Engineering** · Bahria University Karachi Campus · Expected 2027<br>
 Final-year project: SolarVision AR, a phone-based app for surveying flat roofs for solar panels.
 
-<picture><img src="assets/footer.svg" width="100%" alt="Let's talk tech"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let's talk tech"></picture>

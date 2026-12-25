@@ -5,14 +5,9 @@
     @keyframes twinkling { 40%, 60%, 80% { opacity: 1; } 50%, 70% { opacity: .55; } }
     @media (prefers-reduced-motion: reduce) { .text { animation: none; } }
   </style>
-  <defs><linearGradient id="waveLinear" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#d946ef"/>
-      <stop offset="100%" stop-color="#f43f5e"/>
-    </linearGradient></defs>
   <g transform="translate(500, 105) scale(1, 1) translate(-500, -105)">
     <!-- Back Wave Layer -->
-    <path class="wave-path" d="M0 0L 0 130Q 250 170 500 140T 1000 165L 1000 0 Z" fill="url(#waveLinear)" opacity="0.4" transform="scale(-1, 1)" transform-origin="center">
+    <path class="wave-path" d="M0 0L 0 130Q 250 170 500 140T 1000 165L 1000 0 Z" fill="#2dd4bf" opacity="0.4" transform="scale(-1, 1)" transform-origin="center">
       <animate
         attributeName="d"
         dur="20s"
@@ -25,7 +20,7 @@
       />
     </path>
     <!-- Front Wave Layer -->
-    <path class="wave-path" d="M0 0L 0 145Q 250 190 500 160T 1000 170L 1000 0 Z" fill="url(#waveLinear)" opacity="0.9" transform="scale(-1, 1)" transform-origin="center">
+    <path class="wave-path" d="M0 0L 0 145Q 250 190 500 160T 1000 170L 1000 0 Z" fill="#2dd4bf" opacity="1" transform="scale(-1, 1)" transform-origin="center">
       <animate
         attributeName="d"
         dur="20s"
@@ -38,5 +33,5 @@
       />
     </path>
   </g>
-  <text class="text" x="500" y="145" text-anchor="middle" dominant-baseline="central" fill="#fff">let's talk tech!</text>
+  <text class="text" x="500" y="145" text-anchor="middle" dominant-baseline="central" fill="#0d1117">let's talk tech!</text>
 </svg>
