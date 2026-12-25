@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="M Sufiyan Aasim">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signal-header-dark.svg">
+    <img src="assets/signal-header-light.svg" width="100%" alt="M Sufiyan Aasim">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/ieee-dark.svg"><img src="assets/logos/ieee-light.svg" height="24" alt="IEEE Member Number 103096561"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/ieee-member-dark.svg"><img src="assets/logos/ieee-member-light.svg" height="24" alt="IEEE Member Number 103096561"></picture>
 </p>
 
 ## Experience
@@ -148,4 +148,4 @@ Full-Stack Web Development · Digital Marketing &amp; SEO
 **Bachelor of Software Engineering** · Bahria University Karachi Campus · Expected 2027<br>
 Final-year project: SolarVision AR, a phone-based app for surveying flat roofs for solar panels.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Let's build something that holds up."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-footer-dark.svg"><img src="assets/wave-footer-light.svg" width="100%" alt="Let's build something that holds up."></picture>
