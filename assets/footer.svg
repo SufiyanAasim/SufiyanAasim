@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 1000 180" role="img" aria-label="Let's talk tech">
+  <style>
+    .text { font: 700 40px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; animation: twinkling 4s ease-in-out infinite; }
+    .wave-path { transform: rotate(180deg); transform-origin: 50% 50%; transform-origin: 500px 105px; }
+    @keyframes twinkling { 40%, 60%, 80% { opacity: 1; } 50%, 70% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { .text { animation: none; } }
+  </style>
+  <defs><linearGradient id="waveLinear" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient></defs>
+  <g transform="translate(500, 105) scale(1, 1) translate(-500, -105)">
+    <!-- Back Wave Layer -->
+    <path class="wave-path" d="M0 0L 0 130Q 250 170 500 140T 1000 165L 1000 0 Z" fill="url(#waveLinear)" opacity="0.4" transform="scale(-1, 1)" transform-origin="center">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="0s"
+        values="M0 0L 0 130Q 250 170 500 140T 1000 165L 1000 0 Z;M0 0L 0 155Q 250 170 500 150T 1000 140L 1000 0 Z;M0 0L 0 175Q 250 145 500 175T 1000 140L 1000 0 Z;M0 0L 0 130Q 250 170 500 140T 1000 165L 1000 0 Z"
+      />
+    </path>
+    <!-- Front Wave Layer -->
+    <path class="wave-path" d="M0 0L 0 145Q 250 190 500 160T 1000 170L 1000 0 Z" fill="url(#waveLinear)" opacity="0.9" transform="scale(-1, 1)" transform-origin="center">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="-10s"
+        values="M0 0L 0 145Q 250 190 500 160T 1000 170L 1000 0 Z;M0 0L 0 160Q 250 130 500 130T 1000 150L 1000 0 Z;M0 0L 0 155Q 250 135 500 160T 1000 175L 1000 0 Z;M0 0L 0 145Q 250 190 500 160T 1000 170L 1000 0 Z"
+      />
+    </path>
+  </g>
+  <text class="text" x="500" y="145" text-anchor="middle" dominant-baseline="central" fill="#fff">let's talk tech!</text>
+</svg>
